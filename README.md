@@ -3,13 +3,12 @@
 <ul>
   <li>🎓 Computer Engineering @ NTU Singapore 🇸🇬 (Second Major in Business)</li>
   <li>🔭 Currently building LLMs from scratch and RAG systems</li>
-  <li>🏆 DSTA BrainHack 2026 Top 8 Finalist (KampongWatch) · NTU x CAO Huawei Hackathon 2026 Runner-Up</li>
   <li>👯 Looking to collaborate on LLM, RAG and multimodal AI projects</li>
   <li>🌱 Currently learning transformer internals, vector search and quantitative ML</li>
   <li>💬 Ask me about RAG pipelines, hackathons and Chrome extension development</li>
   <li>⚡ Fun fact: I'm a sports enthusiast</li>
 </ul>
-📊 GitHub Stats & Trophies
+📊 GitHub Activity 
 <p align="center"> <img src="https://streak-stats.demolab.com/?user=nazopicasso&theme=nightowl&hide_border=true&cache_seconds=86400" alt="nazopicasso's GitHub Streak" /> </p> <p align="center"> <img src="https://www.gitskins.com/api/section/stats?username=nazopicasso&theme=github-dark&mode=dark" alt="Nikunj's GitHub Stats" /> </p> <p align="center"> <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=nazopicasso&theme=github-dark&mode=dark" alt="nazopicasso's Activity Graph" /> </p>
 🛠️ Languages & Tools
 Programming Languages
