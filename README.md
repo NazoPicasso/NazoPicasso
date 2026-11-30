@@ -1,12 +1,14 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Nikunj</h1> <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-📌 About Me
-🎓 Computer Engineering @ NTU Singapore 🇸🇬 (Second Major in Business)
-🔭 Currently building LLMs from scratch and RAG systems
-🏆 DSTA BrainHack 2026 Top 8 Finalist (KampongWatch) · NTU x CAO Huawei Hackathon 2026 Runner-Up
-👯 Looking to collaborate on LLM, RAG and multimodal AI projects
-🌱 Currently learning transformer internals, vector search and quantitative ML
-💬 Ask me about RAG pipelines, hackathons and Chrome extension development
-⚡ Fun fact: I'm a sports enthusiast
+## 📌 About Me
+<ul>
+  <li>🎓 Computer Engineering @ NTU Singapore 🇸🇬 (Second Major in Business)</li>
+  <li>🔭 Currently building LLMs from scratch and RAG systems</li>
+  <li>🏆 DSTA BrainHack 2026 Top 8 Finalist (KampongWatch) · NTU x CAO Huawei Hackathon 2026 Runner-Up</li>
+  <li>👯 Looking to collaborate on LLM, RAG and multimodal AI projects</li>
+  <li>🌱 Currently learning transformer internals, vector search and quantitative ML</li>
+  <li>💬 Ask me about RAG pipelines, hackathons and Chrome extension development</li>
+  <li>⚡ Fun fact: I'm a sports enthusiast</li>
+</ul>
 📊 GitHub Stats & Trophies
 <p align="center"> <img src="https://streak-stats.demolab.com/?user=nazopicasso&theme=nightowl&hide_border=true&cache_seconds=86400" alt="nazopicasso's GitHub Streak" /> </p> <p align="center"> <img src="https://www.gitskins.com/api/section/stats?username=nazopicasso&theme=github-dark&mode=dark" alt="Nikunj's GitHub Stats" /> </p> <p align="center"> <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=nazopicasso&theme=github-dark&mode=dark" alt="nazopicasso's Activity Graph" /> </p>
 🛠️ Languages & Tools
