@@ -1,25 +1,48 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Nikunj</h1> <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-📌 About Me
-<ul>
-  <li>🎓 Computer Engineering @ NTU Singapore 🇸🇬 (Second Major in Business)</li>
-  <li>🔭 Currently building LLMs from scratch and RAG systems</li>
-  <li>👯 Looking to collaborate on LLM, RAG and multimodal AI projects</li>
-  <li>🌱 Currently learning transformer internals, vector search and quantitative ML</li>
-  <li>💬 Ask me about RAG pipelines, hackathons and Chrome extension development</li>
-  <li>⚡ Fun fact: I'm a sports enthusiast</li>
-</ul>
-📊 GitHub Activity 
-<p align="center"> <img src="https://streak-stats.demolab.com/?user=nazopicasso&theme=nightowl&hide_border=true&cache_seconds=86400" alt="nazopicasso's GitHub Streak" /> </p> <p align="center"> <img src="https://www.gitskins.com/api/section/stats?username=nazopicasso&theme=github-dark&mode=dark" alt="Nikunj's GitHub Stats" /> </p> <p align="center"> <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=nazopicasso&theme=github-dark&mode=dark" alt="nazopicasso's Activity Graph" /> </p>
-🛠️ Languages & Tools
-Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /></p>
-AI / ML
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="48" height="48" style="margin: 4px;" /></p>
-Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /></p>
-Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /></p>
-🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/nikunj-k1012" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nikunjkaushik211@gmail.com&amp;su=Connecting%20with%20Nikunj" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p> <p align="center"><sub>Nikunj</sub></p>
+<!-- Generated cards live in profile/cards/. Rebuild with: python profile/render.py -->
+<p align="center">
+  <img src="profile/cards/header.svg" width="100%" alt="Nikunj Kaushik — GitHub profile"/>
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=NazoPicasso&label=Profile%20views&color=FF8A3D&style=for-the-badge&labelColor=0F1012" alt="profile views"/>
+</p>
+
+<p align="center"><img src="profile/cards/about.svg" width="100%" alt="About me, as a chat"/></p>
+
+<p align="center"><img src="profile/cards/stack.svg" width="100%" alt="Tech stack"/></p>
+
+<p align="center">
+  <img src="profile/cards/stats.svg" width="49%" alt="GitHub stats"/>
+  <img src="profile/cards/languages.svg" width="49%" alt="Most used languages"/>
+</p>
+
+<p align="center"><img src="profile/cards/streak.svg" width="100%" alt="Contribution streak"/></p>
+
+<p align="center"><img src="profile/cards/tetris.svg" width="100%" alt="Contribution Tetris"/></p>
+
+<p align="center"><img src="profile/cards/activity.svg" width="100%" alt="Contribution activity, last 60 days"/></p>
+
+<p align="center"><img src="profile/cards/trophies.svg" width="100%" alt="Trophy cabinet"/></p>
+
+<p align="center"><img src="profile/cards/achievements.svg" width="100%" alt="GitHub achievements"/></p>
+
+<p align="center"><img src="profile/cards/competitive.svg" width="100%" alt="Competitive programming"/></p>
+
+<p align="center">
+<a href="https://github.com/NazoPicasso/Sentinel"><img src="profile/cards/project-1.svg" width="49%" alt="Sentinel"/></a>
+<a href="https://github.com/NazoPicasso/portfolio"><img src="profile/cards/project-2.svg" width="49%" alt="portfolio"/></a>
+<br/>
+<a href="https://github.com/NazoPicasso/llm-from-scratch"><img src="profile/cards/project-3.svg" width="49%" alt="llm-from-scratch"/></a>
+<a href="https://github.com/NazoPicasso/rag-pipeline"><img src="profile/cards/project-4.svg" width="49%" alt="rag-pipeline"/></a>
+<br/>
+</p>
+
+<p align="center">
+<a href="mailto:nikunjkaushik211@gmail.com"><img src="profile/cards/link-email.svg" width="13.4%" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/nikunj-k1012"><img src="profile/cards/link-linkedin.svg" width="13.4%" alt="LinkedIn"/></a>
+<a href="https://github.com/NazoPicasso"><img src="profile/cards/link-github.svg" width="13.4%" alt="GitHub"/></a>
+<a href="https://leetcode.com/u/NazoPicasso/"><img src="profile/cards/link-leetcode.svg" width="13.4%" alt="LeetCode"/></a>
+<a href="https://www.codechef.com/users/NazoPicasso"><img src="profile/cards/link-codechef.svg" width="13.4%" alt="CodeChef"/></a>
+<a href="https://www.geeksforgeeks.org/user/NazoPicasso/"><img src="profile/cards/link-geeksforgeeks.svg" width="13.4%" alt="GeeksforGeeks"/></a>
+<a href="https://www.hackerrank.com/profile/NazoPicasso"><img src="profile/cards/link-hackerrank.svg" width="13.4%" alt="HackerRank"/></a>
+</p>
+
+<p align="center"><img src="profile/cards/footer.svg" width="100%" alt="Thanks for stopping by — let's build something that scales."/></p>
