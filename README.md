@@ -1,56 +1,56 @@
-<h1 align="center">Hey, I'm Nikunj 👋</h1>
 
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Nikunj</h1>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+
+## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fragment+Mono&weight=500&size=22&pause=1200&color=FF8A3D&center=true&vCenter=true&width=700&lines=Computer+Engineering+Student;ML+%2F+AI+Engineer;Full-Stack+Developer;Fintech+%26+HealthTech+Builder" alt="Typing roles" />
+  <!-- <img src="https://www.gitskins.com/api/section/stats?username=nazopicasso&theme=github-dark&mode=dark" alt="nazopicasso's GitHub Stats" width="49%" /> -->
+  <img src="https://streak-stats.demolab.com/?user=nazopicasso&theme=nightowl&hide_border=true&cache_seconds=86400" alt="nazopicasso's GitHub Streak"  />
 </p>
 
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=nazopicasso&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NazoPicasso&label=Profile%20views&color=FF8A3D&style=for-the-badge&labelColor=0F1012" alt="profile views" />
+  <img src="https://www.gitskins.com/api/section/stats?username=nazopicasso&theme=github-dark&mode=dark" alt="Nikunj's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=nazopicasso&theme=github-dark&mode=dark" alt="nazopicasso's Activity Graph" />
 </p>
 
-## 📌 About me
+## 🛠️ Languages & Tools
 
-- 🎓 Computer Engineering @ NTU Singapore 🇸🇬 (second major in Business)
-- 🔭 Building LLMs from scratch and RAG systems
-- 🌱 Learning transformer internals, vector search and quantitative ML
-- 👯 Looking to collaborate on LLM, RAG and multimodal AI projects
-- 💬 Ask me about RAG pipelines, hackathons and Chrome extension development
-- ⚡ Fun fact: I'm a sports enthusiast
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
-## 🛠️ Tech stack
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,cpp,js,ts,react,vite,pytorch,numpy,pandas,sklearn,mysql,postgres,sqlite,git,docker,vscode&perline=9&theme=dark" alt="Tech stack" />
-</p>
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-## 📊 GitHub stats
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=NazoPicasso&show_icons=true&bg_color=0F1012&border_color=26292E&title_color=FF8A3D&icon_color=FFD45C&text_color=F3EEE6&border_radius=18&rank_icon=github" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NazoPicasso&layout=compact&bg_color=0F1012&border_color=26292E&title_color=FF8A3D&text_color=F3EEE6&border_radius=18" alt="Top languages" />
-</p>
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=NazoPicasso&background=0F1012&border=26292E&stroke=26292E&ring=FF8A3D&fire=FF8A3D&currStreakLabel=FFD45C&currStreakNum=F3EEE6&sideLabels=F3EEE6&sideNums=F3EEE6&dates=A29C94&border_radius=18" alt="Streak" />
-</p>
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NazoPicasso&bg_color=0F1012&color=F3EEE6&line=FF8A3D&point=FFD45C&area=true&area_color=FF8A3D&hide_border=true" alt="Activity graph" />
-</p>
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Nikunj" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-## 🚀 Projects
 
-<p align="center">
-  <a href="https://github.com/NazoPicasso/Sentinel"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NazoPicasso&repo=Sentinel&bg_color=FF8A3D&border_color=FF8A3D&title_color=17120C&text_color=17120C&icon_color=17120C&border_radius=18" alt="Sentinel" /></a>
-  <a href="https://github.com/NazoPicasso/portfolio"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=NazoPicasso&repo=portfolio&bg_color=FF9EB1&border_color=FF9EB1&title_color=17120C&text_color=17120C&icon_color=17120C&border_radius=18" alt="Portfolio" /></a>
-</p>
+<div align="center">
+  <!---->
+</div>
 
-## 🔗 Connect
+<p align="center"><sub>Nikunj</sub></p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/nikunj-k1012"><img src="https://img.shields.io/badge/LinkedIn-FF8A3D?style=for-the-badge&logo=linkedin&logoColor=0F1012" alt="LinkedIn" /></a>
-  <a href="mailto:nikunjkaushik211@gmail.com"><img src="https://img.shields.io/badge/Email-FFD45C?style=for-the-badge&logo=gmail&logoColor=0F1012" alt="Email" /></a>
-  <a href="https://github.com/NazoPicasso"><img src="https://img.shields.io/badge/GitHub-8FD694?style=for-the-badge&logo=github&logoColor=0F1012" alt="GitHub" /></a>
-</p>
+<p align="center"><sub>Nikunj  · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
 
-<p align="center"><sub>Thanks for stopping by — let's build something that scales.</sub></p>
