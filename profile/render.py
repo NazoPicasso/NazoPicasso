@@ -19,50 +19,42 @@ STATIC = os.environ.get("STATIC") == "1"
 CONFIG = {
     "username": "NazoPicasso",
     "name": "Nikunj Kaushik",
-    "roles": ["Computer Engineering Student", "ML / AI Engineer", "Full-Stack Developer", "Fintech & HealthTech Builder"],
+    "roles": ["Computer Engineering Student", "LLM & RAG Builder", "Chrome Extension Developer", "Sports Enthusiast"],
     "location": "Singapore",
     "college": "NTU Singapore · Computer Eng + Business",
     "years": "2024 – 2028",
     "learning": "Transformer internals · vector search · quant ML",
-    "status": "open to internships",
+    "status": "open to collaborate",
     # shown on the three rings (slugs must exist in profile/icons.json, 12 each)
     "rings": [
-        ("// languages & web", "#FF8A3D", ["python", "openjdk", "cplusplus", "javascript", "typescript", "html5", "css", "react", "vite", "tailwindcss", "nodedotjs", "flask"]),
-        ("// ai / ml", "#8FD694", ["pytorch", "numpy", "pandas", "scikitlearn", "tensorflow", "huggingface", "langchain", "opencv", "jupyter", "keras", "scipy", "streamlit"]),
-        ("// data & tooling", "#FFD45C", ["mysql", "postgresql", "sqlite", "mongodb", "git", "github", "docker", "linux", "googlechrome", "postman", "fastapi", "vscode"]),
+        ("// languages & frontend", "#FF8A3D", ["python", "openjdk", "cplusplus", "javascript", "html5", "css", "react"]),
+        ("// ai / ml", "#8FD694", ["pytorch", "numpy", "pandas", "scikitlearn"]),
+        ("// database & tools", "#FFD45C", ["mysql", "postgresql", "sqlite", "git", "docker", "vscode"]),
     ],
-    "orbit": ["python", "pytorch", "react", "javascript", "docker", "git", "postgresql", "typescript"],
-    # TODO: replace the two sample projects (LLM / RAG) with your real repos
+    "orbit": ["python", "pytorch", "react", "javascript", "docker", "git", "postgresql", "openjdk"],
+    # Empty placeholder cards. Fill these in later (name / description / language / tech slugs) and remove "empty": True.
+    "empty_cards": True,   # trophy cabinet + achievements show as empty slots until you set this to False
     "projects": [
-        {"repo": "Sentinel", "url": "https://github.com/NazoPicasso/Sentinel", "lang": "Python", "lc": "#FFD45C",
-         "desc": "Multi-agent misinformation and scam detection platform with a Chrome extension and community reporting.",
-         "tech": ["python", "javascript", "googlechrome", "react"]},
-        {"repo": "portfolio", "url": "https://github.com/NazoPicasso/portfolio", "lang": "JavaScript", "lc": "#FFD45C",
-         "desc": "Personal portfolio site with a circuit-schematic aesthetic, built with Vite and React.",
-         "tech": ["react", "vite", "javascript", "css"]},
-        {"repo": "llm-from-scratch", "url": "https://github.com/NazoPicasso/llm-from-scratch", "lang": "Python", "lc": "#8FD694",
-         "desc": "GPT-style transformer built from scratch in PyTorch: tokenizer, attention blocks and a training loop.",
-         "tech": ["python", "pytorch", "numpy", "jupyter"], "placeholder": True},
-        {"repo": "rag-pipeline", "url": "https://github.com/NazoPicasso/rag-pipeline", "lang": "Python", "lc": "#8FD694",
-         "desc": "Retrieval-augmented generation pipeline with chunking, embeddings and vector search over your own documents.",
-         "tech": ["python", "langchain", "fastapi", "postgresql"], "placeholder": True},
+        {"repo": "project-name", "url": "https://github.com/NazoPicasso?tab=repositories", "lang": "Language", "lc": "#17120C",
+         "desc": "Short description goes here: what it does and what it is built with.", "tech": [], "placeholder": True, "empty": True}
+        for _ in range(4)
     ],
-    # TODO: put your real handles + counts (sample numbers are tagged "sample data" until placeholder=False)
     "platforms": [
-        {"slug": "leetcode", "name": "LeetCode", "solved": 150, "goal": 300, "user": "NazoPicasso", "url": "https://leetcode.com/u/NazoPicasso/", "color": "#FF8A3D"},
-        {"slug": "codechef", "name": "CodeChef", "solved": 80, "goal": 200, "user": "NazoPicasso", "url": "https://www.codechef.com/users/NazoPicasso", "color": "#FF9EB1"},
-        {"slug": "geeksforgeeks", "name": "GeeksforGeeks", "solved": 120, "goal": 300, "user": "NazoPicasso", "url": "https://www.geeksforgeeks.org/user/NazoPicasso/", "color": "#8FD694"},
-        {"slug": "hackerrank", "name": "HackerRank", "solved": 90, "goal": 200, "user": "NazoPicasso", "url": "https://www.hackerrank.com/profile/NazoPicasso", "color": "#FFD45C"},
+        {"slug": "leetcode", "name": "LeetCode", "solved": None, "goal": 1, "user": None, "url": "https://leetcode.com/", "color": "#FF8A3D"},
+        {"slug": "codechef", "name": "CodeChef", "solved": None, "goal": 1, "user": None, "url": "https://www.codechef.com/", "color": "#FF9EB1"},
+        {"slug": "geeksforgeeks", "name": "GeeksforGeeks", "solved": None, "goal": 1, "user": None, "url": "https://www.geeksforgeeks.org/", "color": "#8FD694"},
+        {"slug": "hackerrank", "name": "HackerRank", "solved": None, "goal": 1, "user": None, "url": "https://www.hackerrank.com/", "color": "#FFD45C"},
     ],
     "platforms_placeholder": True,
+    # only the profiles that are in your README; add LeetCode / CodeChef / GfG / HackerRank here once you have handles
     "links": [
-        ("Email", "gmail", "mailto:nikunjkaushik211@gmail.com", "#FF8A3D"),
+        ("Email", "gmail", "https://mail.google.com/mail/?view=cm&fs=1&to=nikunjkaushik211@gmail.com&su=Connecting%20with%20Nikunj", "#FF8A3D"),
         ("LinkedIn", "linkedin", "https://www.linkedin.com/in/nikunj-k1012", "#FF9EB1"),
         ("GitHub", "github", "https://github.com/NazoPicasso", "#8FD694"),
-        ("LeetCode", "leetcode", "https://leetcode.com/u/NazoPicasso/", "#FFD45C"),
-        ("CodeChef", "codechef", "https://www.codechef.com/users/NazoPicasso", "#FF8A3D"),
-        ("GeeksforGeeks", "geeksforgeeks", "https://www.geeksforgeeks.org/user/NazoPicasso/", "#FF9EB1"),
-        ("HackerRank", "hackerrank", "https://www.hackerrank.com/profile/NazoPicasso", "#8FD694"),
+        ("LeetCode", "leetcode", "https://leetcode.com/", "#FFD45C"),
+        ("CodeChef", "codechef", "https://www.codechef.com/", "#FF8A3D"),
+        ("GeeksforGeeks", "geeksforgeeks", "https://www.geeksforgeeks.org/", "#FF9EB1"),
+        ("HackerRank", "hackerrank", "https://www.hackerrank.com/", "#8FD694"),
     ],
     "footer": "Thanks for stopping by — let's build something that scales.",
 }
@@ -176,6 +168,7 @@ class Ctx:
         self.defs, self.css, self.body = [], [], []
         self.chars = {k: set() for k in FONT_FILES}
         self.w, self.h = FULL, 0
+        self.tag = None
 
     def uid(self, k="i"):
         self.n += 1; return f"{self.p}{k}{self.n}"
@@ -216,10 +209,11 @@ def compose(name, fn, data, kind="gh", animated=True):
         c = Ctx(name, st, "s" if st else "a"); fn(c, data); ctxs.append(c)
     w, h = ctxs[0].w, ctxs[0].h
     sample = (kind == "gh" and data["sample"]) or (kind == "cfg" and CONFIG.get("_placeholder_" + name))
-    if sample:
+    tagtxt = ctxs[0].tag or ("placeholder" if kind == "cfg" else "sample data")
+    if sample or ctxs[0].tag:
         for c in ctxs:
-            if kind == "cfg": c.add(c.text(w - 20, h - 10, "sample data", "m4", 11, DARK if name.startswith("project") else MUTED, "end", 'opacity=".6"'))
-            else: c.add(c.text(w - 22, 30, "sample data", "m4", 11, MUTED, "end", 'opacity=".75"'))
+            if kind == "cfg": c.add(c.text(w - 20, h - 10, tagtxt, "m4", 11, DARK if name.startswith("project") else MUTED, "end", 'opacity=".6"'))
+            else: c.add(c.text(w - 22, 30, tagtxt, "m4", 11, MUTED, "end", 'opacity=".75"'))
     chars = {k: set().union(*[c.chars[k] for c in ctxs]) for k in FONT_FILES}
     faces = ""
     for k, cs in chars.items():
@@ -549,13 +543,13 @@ def card_header(c, d):
 # ───────────────────────────── 2. about as a chat app ─────────────────────────────
 CHAT = [
     ("q", "Who are you?"),
-    ("a", "Nikunj. Computer Engineering at NTU Singapore with a second major in Business, and a sports enthusiast on the side."),
+    ("a", "Nikunj. Computer Engineering at NTU Singapore with a second major in Business. Fun fact: I'm a sports enthusiast."),
     ("q", "What are you building right now?"),
-    ("a", "LLMs from scratch and RAG systems, plus Sentinel, a multi-agent scam and misinformation detector with a Chrome extension."),
+    ("a", "LLMs from scratch and RAG systems."),
     ("q", "What are you learning?"),
-    ("a", "Transformer internals, vector search and quantitative ML. Fintech and HealthTech are where I want to apply it."),
+    ("a", "Transformer internals, vector search and quantitative ML."),
     ("q", "Want to collaborate?"),
-    ("a", "Always. LLM, RAG and multimodal AI projects. Ask me about RAG pipelines, hackathons and Chrome extension development."),
+    ("a", "Yes! LLM, RAG and multimodal AI projects. Ask me about RAG pipelines, hackathons and Chrome extension development."),
 ]
 
 def wrap(c, text, f, size, maxw):
@@ -625,14 +619,14 @@ def card_stack(c, d):
     def proj(R, ky, roll, th):
         x3, z3 = R * math.cos(th), R * math.sin(th); sx, sy = x3, z3 * ky; a = math.radians(roll)
         return cx + sx * math.cos(a) - sy * math.sin(a), cy + sx * math.sin(a) + sy * math.cos(a), z3 / R
-    c.add(c.text(52, 52, "Tech Stack", "b7", 22), c.text(52, 76, "36 tools on three rings", "m4", 13, MUTED))
+    c.add(c.text(52, 52, "Languages & Tools", "b7", 22), c.text(52, 76, f"{sum(len(r_[2]) for r_ in CONFIG['rings'])} tools on three rings", "m4", 13, MUTED))
     # ring guides + titles
     for (title, col, slugs), (R, ky, roll, sec, dr, ph) in zip(CONFIG["rings"], rings):
         pts = [proj(R, ky, roll, 2 * math.pi * i / 120) for i in range(120)]
         c.add(f'<polygon points="{" ".join(f"{r(x)},{r(y)}" for x, y, _ in pts)}" fill="none" stroke="{col}" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="2 7"/>')
         bx, by, _ = proj(R, ky, roll, -math.pi / 2)
         c.add(c.text(bx, by - 36, title, "m4", 13, col, "middle"))
-    if c.static: c.add(c.text(cx, cy + 6, "my stack", "b8", 34, TEXT, "middle", 'opacity=".95"'), c.text(cx, cy + 30, "python · ml · web", "m4", 12, MUTED, "middle"))
+    if c.static: c.add(c.text(cx, cy + 6, "my stack", "b8", 34, TEXT, "middle", 'opacity=".95"'), c.text(cx, cy + 30, "languages · ai/ml · tools", "m4", 12, MUTED, "middle"))
     items = []
     for ri, ((title, col, slugs), (R, ky, roll, sec, dr, ph)) in enumerate(zip(CONFIG["rings"], rings)):
         for k, slug in enumerate(slugs):
@@ -661,7 +655,7 @@ def card_stack(c, d):
     # back items sit behind the core label, front items in front of it
     c.add("".join(back))
     c.add(f'<ellipse cx="{cx}" cy="{cy + 4}" rx="96" ry="38" fill="{BG}" opacity=".55"/>', c.text(cx, cy + 6, "my stack", "b8", 34, TEXT, "middle", 'opacity=".95"'),
-          c.text(cx, cy + 30, "python · ml · web", "m4", 12, MUTED, "middle"))
+          c.text(cx, cy + 30, "languages · ai/ml · tools", "m4", 12, MUTED, "middle"))
     c.add("".join(front))
 
 
@@ -954,12 +948,13 @@ METALS = {
 TROPHY_COL = {"gold": BUTTER, "silver": "#D9DDE3", "bronze": "#D98A4E"}
 
 def card_trophies(c, d):
-    c.h = 488
+    c.h = 488; empty = CONFIG.get("empty_cards", True)
+    if empty: c.tag = "placeholder"
     age = max(1, round((d["today"] - d["created"]).days / 365))
     ms = [("Commits", d["commits"], (100, 500, 1000)), ("Stars", d["stars"], (5, 25, 100)), ("Pull Requests", d["prs"], (10, 50, 200)),
           ("Repositories", d["repos"], (5, 20, 50)), ("Followers", d["followers"], (10, 50, 200)), ("Issues", d["issues"], (5, 25, 100)),
           ("Years on GitHub", age, (1, 3, 5))]
-    c.add(c.text(34, 44, "Trophy Cabinet", "b7", 22), c.text(34, 68, "ranked by thresholds: bronze → silver → gold", "m4", 13, MUTED))
+    c.add(c.text(34, 44, "Trophy Cabinet", "b7", 22), c.text(34, 68, "empty for now · fills in later" if empty else "ranked by thresholds: bronze → silver → gold", "m4", 13, MUTED))
     grads = {}
     for m, stops in METALS.items():
         gid = c.uid("mt")
@@ -973,6 +968,17 @@ def card_trophies(c, d):
     fk = c.kf("0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}"); sk = c.kf("0%,100%{opacity:.75}50%{opacity:1}")
     for i, (lab, v, (b, s, g)) in enumerate(ms):
         cx = cw * i + cw / 2
+        if empty:
+            c.add(f'<polygon points="{r(cx - 8)},82 {r(cx + 8)},82 {r(cx + 78)},352 {r(cx - 78)},352" fill="url(#{spot})" opacity=".6"/>')
+            PY, wx, wy, ph = 366, 56, 20, 44; top, left, right = iso_box(cx, PY, ph, wx, wy)
+            c.add(f'<polygon points="{left}" fill="#1B1D21"/><polygon points="{right}" fill="#25282D"/><polygon points="{top}" fill="#2A2D33" stroke="#3A3D43"/>')
+            c.add(f'<g transform="translate({r(cx)} {PY - ph - 6})"><g fill="none" stroke="#3A3D43" stroke-width="2" stroke-dasharray="5 5" stroke-linejoin="round" stroke-linecap="round">'
+                  '<rect x="-26" y="-12" width="52" height="10" rx="3"/><rect x="-6" y="-38" width="12" height="28"/><ellipse cx="0" cy="-38" rx="12" ry="5"/>'
+                  '<path d="M-35 -98C-58 -98 -58 -64 -28 -58M35 -98C58 -98 58 -64 28 -58"/><path d="M-35 -104H35C35 -66 24 -46 0 -42C-24 -46 -35 -66 -35 -104Z"/><ellipse cx="0" cy="-104" rx="35" ry="7"/></g>'
+                  + c.text(0, -64, "?", "b8", 30, "#3A3D43", "middle") + '</g>')
+            c.add(c.text(cx, 440, lab, "b7", 15, MUTED, "middle"), c.text(cx, 459, "—", "m4", 12, MUTED, "middle"),
+                  f'<rect x="{r(cx - 50)}" y="468" width="100" height="5" rx="2.5" fill="{BORDER}"/>')
+            continue
         tier = "gold" if v >= g else "silver" if v >= s else "bronze"
         nxt = None if tier == "gold" else (g if tier == "silver" else s)
         prev = 0 if tier == "bronze" else (s if tier == "silver" else g)
@@ -1015,9 +1021,12 @@ GLYPH = {
 }
 
 def card_achievements(c, d):
-    ach = d["achievements"][:8]; n = len(ach); c.h = 290; T = 12
+    ghost = CONFIG.get("empty_cards", True)
+    ach = [("?", "—", 1)] * 6 if ghost else d["achievements"][:8]; n = len(ach); c.h = 290; T = 12
+    if ghost: c.tag = "placeholder"
     c.add(c.text(34, 44, "GitHub Achievements", "b7", 22))
-    if d.get("ach_sample"): c.add(c.text(34, 68, "sample badges · live scrape failed", "m4", 12, MUTED))
+    if ghost: c.add(c.text(34, 68, "empty for now · fills in later", "m4", 12, MUTED))
+    elif d.get("ach_sample"): c.add(c.text(34, 68, "sample badges · live scrape failed", "m4", 12, MUTED))
     accents = [TANG, BUTTER, SAGE, BLUSH]; R = 52
     hexp = " ".join(f"{r(R * math.cos(math.radians(30 + 60 * k)), 2)},{r(R * math.sin(math.radians(30 + 60 * k)), 2)}" for k in range(6))
     hexi = " ".join(f"{r((R - 9) * math.cos(math.radians(30 + 60 * k)), 2)},{r((R - 9) * math.sin(math.radians(30 + 60 * k)), 2)}" for k in range(6))
@@ -1026,15 +1035,16 @@ def card_achievements(c, d):
         fp = c.kf("0%,40%{transform:scaleX(1)}46%{transform:scaleX(0)}52%,100%{transform:scaleX(1)}")
         c.rule(".bs", f"animation:{sp} {T}s cubic-bezier(.3,1.3,.5,1) infinite both"); c.rule(".bf", f"animation:{fp} 6s ease-in-out infinite")
     for i, (slug, name, tier) in enumerate(ach):
-        cx = 64 + R + (FULL - 128 - 2 * R) * (i / max(1, n - 1)) if n > 1 else FULL / 2; cy = 148; col = accents[i % 4]
+        cx = 64 + R + (FULL - 128 - 2 * R) * (i / max(1, n - 1)) if n > 1 else FULL / 2; cy = 148; col = "#3A3D43" if ghost else accents[i % 4]
         bg = c.grad([(0, "#22252A"), (1, "#15171A")], 0, 0, 0, 1)
         gl = GLYPH.get(slug, GLYPH["starstruck"])
-        hexg = (f'<polygon points="{hexp}" fill="url(#{bg})" stroke="{col}" stroke-width="3" stroke-linejoin="round"/><polygon points="{hexi}" fill="none" stroke="{col}" stroke-opacity=".35" stroke-width="1.2"/>')
+        hexg = (f'<polygon points="{hexp}" fill="url(#{bg})" stroke="{col}" stroke-width="3" stroke-linejoin="round"{' stroke-dasharray="7 6"' if ghost else ''}/><polygon points="{hexi}" fill="none" stroke="{col}" stroke-opacity=".35" stroke-width="1.2"/>')
         fcls = "" if c.static else ' class="bf"'
         glyph = (f'<g{fcls} style="transform-box:fill-box;transform-origin:center;{"" if c.static else f"animation-delay:{r(i * .7, 1)}s"}"><g transform="translate(-24 -24) scale(2)" fill="none" stroke="{col}" stroke-width="1.7" '
                  f'stroke-linecap="round" stroke-linejoin="round"><path d="{gl}"/></g></g>')
+        if ghost: glyph = c.text(0, 14, "?", "b8", 44, col, "middle")
         chip = ""
-        if tier > 1:
+        if tier > 1 and not ghost:
             chip = f'<g transform="translate({R - 14} {R - 20})"><rect x="-18" y="-11" width="36" height="22" rx="11" fill="{col}" stroke="{BG}" stroke-width="3"/>' + c.text(0, 5, f"x{tier}", "b8", 13, DARK, "middle") + "</g>"
         size = 16
         while c.tw(name, "b7", size) > 150 and size > 11: size -= 1
@@ -1059,9 +1069,10 @@ def card_cp(c, d):
             ks = c.kf("0%,55%{transform:translateX(-120px)}80%,100%{transform:translateX(480px)}")
             g += f'<g style="animation:{ks} {T}s ease-in-out infinite;animation-delay:{r(i * .9, 1)}s"><polygon points="{r(x)},{y - 4} {r(x + 70)},{y - 4} {r(x + 20)},{y + H + 4} {r(x - 50)},{y + H + 4}" fill="url(#{shine})"/></g>'
         g += '</g>'
-        bw = W - 48; prog = min(1, p["solved"] / p["goal"])
-        g += (c.text(x + 24, y + 48, p["name"], "b8", 26, DARK) + c.text(x + 24, y + 70, "@" + p["user"], "m4", 13, DARK, extra='opacity=".7"')
-              + c.text(x + 24, y + 134, str(p["solved"]), "b8", 58, DARK) + c.text(x + 24 + c.tw(str(p["solved"]), "b8", 58) + 10, y + 134, "solved", "m4", 14, DARK, extra='opacity=".75"')
+        bw = W - 48; solved = p["solved"]; prog = 0 if solved is None else min(1, solved / p["goal"])
+        sv = "—" if solved is None else str(solved)
+        g += (c.text(x + 24, y + 48, p["name"], "b8", 26, DARK) + c.text(x + 24, y + 70, "@" + (p["user"] or "your-handle"), "m4", 13, DARK, extra='opacity=".7"')
+              + c.text(x + 24, y + 134, sv, "b8", 58, DARK) + c.text(x + 24 + c.tw(sv, "b8", 58) + 10, y + 134, "solved", "m4", 14, DARK, extra='opacity=".75"')
               + f'<rect x="{r(x + 24)}" y="{y + H - 22}" width="{r(bw)}" height="8" rx="4" fill="{DARK}" opacity=".18"/><rect x="{r(x + 24)}" y="{y + H - 22}" width="{r(bw * prog)}" height="8" rx="4" fill="{DARK}" opacity=".85"/>')
         c.add(f'<a href="{esc(p["url"])}">{fl}{g}{"</g>" if fl else ""}</a>')
 
@@ -1084,9 +1095,13 @@ def card_project(i):
         for k, l in enumerate(lines): c.add(c.text(30, 98 + k * 25, l, "b5", 17, DARK, extra='opacity=".88"'))
         lw = c.tw(p["lang"], "m4", 13) + 38
         c.add(f'<rect x="30" y="166" width="{r(lw)}" height="32" rx="16" fill="{DARK}" fill-opacity=".14"/><circle cx="48" cy="182" r="6" fill="{DARK}"/>' + c.text(62, 187, p["lang"], "m4", 13, DARK))
-        for k, slug in enumerate(reversed(p["tech"][:4])):
+        for k in range(4):
             x = W - 30 - 18 - k * 42
-            c.add(f'<circle cx="{x}" cy="182" r="18" fill="#F7F2EA"/>' + icon(slug, x, 182, 20, ball_color("#" + ICONS[slug]["hex"].lstrip("#"))))
+            if k < len(p["tech"]):
+                slug = list(reversed(p["tech"][:4]))[k - (4 - len(p["tech"][:4]))] if False else list(reversed(p["tech"][:4]))[k] if k < len(p["tech"][:4]) else None
+                if slug: c.add(f'<circle cx="{x}" cy="182" r="18" fill="#F7F2EA"/>' + icon(slug, x, 182, 20, ball_color("#" + ICONS[slug]["hex"].lstrip("#"))))
+            elif p.get("empty"):
+                c.add(f'<circle cx="{x}" cy="182" r="17" fill="none" stroke="{DARK}" stroke-opacity=".35" stroke-width="1.5" stroke-dasharray="4 4"/>')
         # whole card is a link
         c.body = [f'<a href="{esc(p["url"])}">' + "".join(c.body) + "</a>"]
     return fn
@@ -1135,16 +1150,34 @@ def write_readme(user):
     projects = "\n".join(
         f'<a href="{esc(p["url"])}"><img src="profile/cards/project-{i + 1}.svg" width="49%" alt="{esc(p["repo"])}"/></a>' + ("" if i % 2 == 0 else "\n<br/>")
         for i, p in enumerate(CONFIG["projects"]))
-    md = f'''<!-- Generated cards live in profile/cards/. Rebuild with: python profile/render.py -->
+    cp = f'<p align="center">{img("competitive", alt="Competitive programming")}</p>'
+    def pbtn(p): return f'<a href="{esc(p["url"])}"><img src="profile/cards/project-{CONFIG["projects"].index(p) + 1}.svg" width="49%" alt="{esc(p["repo"])}"/></a>'
+
+    md = f'''<!-- Cards are generated into profile/cards/ by profile/render.py (GitHub Action). This file is regenerated too: edit write_readme() in render.py. -->
+<h1 align="center">Hey, I'm Nikunj 👋</h1>
+
 <p align="center">
-  {img("header", alt="Nikunj Kaushik — GitHub profile")}
+  {img("header", alt="Nikunj Kaushik, GitHub profile")}
   <br/>
   <img src="https://komarev.com/ghpvc/?username={user}&label=Profile%20views&color=FF8A3D&style=for-the-badge&labelColor=0F1012" alt="profile views"/>
 </p>
 
+## 📌 About Me
+
+- 🎓 Computer Engineering @ NTU Singapore 🇸🇬 (Second Major in Business)
+- 🔭 Currently building LLMs from scratch and RAG systems
+- 👯 Looking to collaborate on LLM, RAG and multimodal AI projects
+- 🌱 Currently learning transformer internals, vector search and quantitative ML
+- 💬 Ask me about RAG pipelines, hackathons and Chrome extension development
+- ⚡ Fun fact: I'm a sports enthusiast
+
 <p align="center">{img("about", alt="About me, as a chat")}</p>
 
-<p align="center">{img("stack", alt="Tech stack")}</p>
+## 🛠️ Languages & Tools
+
+<p align="center">{img("stack", alt="Languages and tools: Python, Java, C++, JavaScript, PyTorch, NumPy, Pandas, scikit-learn, HTML5, CSS3, React, MySQL, PostgreSQL, SQLite, Git, Docker, VS Code")}</p>
+
+## 📊 GitHub Activity
 
 <p align="center">
   {img("stats", "49%", "GitHub stats")}
@@ -1157,15 +1190,25 @@ def write_readme(user):
 
 <p align="center">{img("activity", alt="Contribution activity, last 60 days")}</p>
 
+## 🏆 Trophy Cabinet
+
 <p align="center">{img("trophies", alt="Trophy cabinet")}</p>
+
+## 🎖️ GitHub Achievements
 
 <p align="center">{img("achievements", alt="GitHub achievements")}</p>
 
-<p align="center">{img("competitive", alt="Competitive programming")}</p>
+## 💻 Competitive Programming
+
+{cp}
+
+## 🚀 Projects
 
 <p align="center">
 {projects}
 </p>
+
+## 🔗 Connect with Me
 
 <p align="center">
 {links}</p>
@@ -1220,7 +1263,7 @@ def main():
     for i in range(len(CONFIG["projects"])): compose(f"project-{i + 1}", card_project(i), d, kind="cfg")
     for i, (n, *_ ) in enumerate(CONFIG["links"]): compose(f"link-{n.lower()}", card_button(i), d, kind=None)
     compose("footer", card_footer, d, kind=None)
-    write_readme(d["login"])
+    if os.environ.get("WRITE_README") == "1": write_readme(d["login"])   # off by default: README.md is yours to edit
     wf = ROOT / ".github" / "workflows"; wf.mkdir(parents=True, exist_ok=True); (wf / "profile-cards.yml").write_text(WORKFLOW)
     miss = {k: sorted(f.missing) for k, f in FONTS.items() if f.missing}
     if miss: print("  ! glyphs missing from fonts:", miss)
