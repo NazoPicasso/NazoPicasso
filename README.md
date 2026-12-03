@@ -1,56 +1,48 @@
-
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Nikunj</h1>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
-## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
-
-## 📊 GitHub Stats & Trophies
+<!-- Generated cards live in profile/cards/. Rebuild with: python profile/render.py -->
 <p align="center">
-  <!-- <img src="https://www.gitskins.com/api/section/stats?username=nazopicasso&theme=github-dark&mode=dark" alt="nazopicasso's GitHub Stats" width="49%" /> -->
-  <img src="https://streak-stats.demolab.com/?user=nazopicasso&theme=nightowl&hide_border=true&cache_seconds=86400" alt="nazopicasso's GitHub Streak"  />
+  <img src="profile/cards/header.svg" width="100%" alt="Nikunj Kaushik — GitHub profile"/>
+  <br/>
+  <img src="https://komarev.com/ghpvc/?username=NazoPicasso&label=Profile%20views&color=FF8A3D&style=for-the-badge&labelColor=0F1012" alt="profile views"/>
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=nazopicasso&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
+<p align="center"><img src="profile/cards/about.svg" width="100%" alt="About me, as a chat"/></p>
+
+<p align="center"><img src="profile/cards/stack.svg" width="100%" alt="Tech stack"/></p>
+
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=nazopicasso&theme=github-dark&mode=dark" alt="Nikunj's GitHub Trophies" />
+  <img src="profile/cards/stats.svg" width="49%" alt="GitHub stats"/>
+  <img src="profile/cards/languages.svg" width="49%" alt="Most used languages"/>
 </p>
+
+<p align="center"><img src="profile/cards/streak.svg" width="100%" alt="Contribution streak"/></p>
+
+<p align="center"><img src="profile/cards/tetris.svg" width="100%" alt="Contribution Tetris"/></p>
+
+<p align="center"><img src="profile/cards/activity.svg" width="100%" alt="Contribution activity, last 60 days"/></p>
+
+<p align="center"><img src="profile/cards/trophies.svg" width="100%" alt="Trophy cabinet"/></p>
+
+<p align="center"><img src="profile/cards/achievements.svg" width="100%" alt="GitHub achievements"/></p>
+
+<p align="center"><img src="profile/cards/competitive.svg" width="100%" alt="Competitive programming"/></p>
+
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=nazopicasso&theme=github-dark&mode=dark" alt="nazopicasso's Activity Graph" />
+<a href="https://github.com/NazoPicasso/Sentinel"><img src="profile/cards/project-1.svg" width="49%" alt="Sentinel"/></a>
+<a href="https://github.com/NazoPicasso/portfolio"><img src="profile/cards/project-2.svg" width="49%" alt="portfolio"/></a>
+<br/>
+<a href="https://github.com/NazoPicasso/llm-from-scratch"><img src="profile/cards/project-3.svg" width="49%" alt="llm-from-scratch"/></a>
+<a href="https://github.com/NazoPicasso/rag-pipeline"><img src="profile/cards/project-4.svg" width="49%" alt="rag-pipeline"/></a>
+<br/>
 </p>
 
-## 🛠️ Languages & Tools
+<p align="center">
+<a href="mailto:nikunjkaushik211@gmail.com"><img src="profile/cards/link-email.svg" width="13.4%" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/nikunj-k1012"><img src="profile/cards/link-linkedin.svg" width="13.4%" alt="LinkedIn"/></a>
+<a href="https://github.com/NazoPicasso"><img src="profile/cards/link-github.svg" width="13.4%" alt="GitHub"/></a>
+<a href="https://leetcode.com/u/NazoPicasso/"><img src="profile/cards/link-leetcode.svg" width="13.4%" alt="LeetCode"/></a>
+<a href="https://www.codechef.com/users/NazoPicasso"><img src="profile/cards/link-codechef.svg" width="13.4%" alt="CodeChef"/></a>
+<a href="https://www.geeksforgeeks.org/user/NazoPicasso/"><img src="profile/cards/link-geeksforgeeks.svg" width="13.4%" alt="GeeksforGeeks"/></a>
+<a href="https://www.hackerrank.com/profile/NazoPicasso"><img src="profile/cards/link-hackerrank.svg" width="13.4%" alt="HackerRank"/></a>
+</p>
 
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
-
-## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Nikunj" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Nikunj</sub></p>
-
-<p align="center"><sub>Nikunj  · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
-
+<p align="center"><img src="profile/cards/footer.svg" width="100%" alt="Thanks for stopping by — let's build something that scales."/></p>
