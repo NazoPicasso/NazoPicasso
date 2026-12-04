@@ -75,7 +75,7 @@ TANG, BUTTER, SAGE, BLUSH = "#FF8A3D", "#FFD45C", "#8FD694", "#FF9EB1"
 HEAT = ["#1C1E22", "#2E4429", "#4C7A38", "#8FD694", "#FFD45C", "#FF8A3D"]
 DARK = "#17120C"
 FULL, HALF = 1280, 630
-VER = "20261204b"   # bump this when you change cards, then re-run: forces browsers/GitHub to refetch the images
+VER = "20261204d"   # bump this when you change cards, then re-run: forces browsers/GitHub to refetch the images
 
 # ───────────────────────────── helpers ─────────────────────────────
 def r(x, p=1):
@@ -987,7 +987,7 @@ def refresh_platforms():
             try: v = FETCHERS[p["slug"]](p["user"])
             except Exception as e: v = None; print(f"  {p['slug']}: live fetch failed ({e}); using data.json")
             if v is not None: p["solved"] = v; print(f"  {p['slug']}: live count {v}")
-    CONFIG["_placeholder_competitive"] = any(p["user"] is None for p in CONFIG["platforms"])
+    CONFIG["_placeholder_competitive"] = False   # no corner tag on this card
 
 # ───────────────────────────── official GitHub badge art ─────────────────────────────
 TIER_NAME = {1: "default", 2: "bronze", 3: "silver", 4: "gold"}
@@ -1024,7 +1024,6 @@ TROPHY_COL = {"gold": BUTTER, "silver": "#D9DDE3", "bronze": "#D98A4E"}
 
 def card_trophies(c, d):
     c.h = 488; empty = CONFIG.get("empty_cards", True)
-    if empty: c.tag = "placeholder"
     age = max(1, round((d["today"] - d["created"]).days / 365))
     ms = [("Commits", d["commits"], (100, 500, 1000)), ("Stars", d["stars"], (5, 25, 100)), ("Pull Requests", d["prs"], (10, 50, 200)),
           ("Repositories", d["repos"], (5, 20, 50)), ("Followers", d["followers"], (10, 50, 200)), ("Issues", d["issues"], (5, 25, 100)),
@@ -1098,7 +1097,6 @@ GLYPH = {
 def card_achievements(c, d):
     manual = CONFIG.get("achievements"); ghost = (not manual) and CONFIG.get("empty_cards", True)
     ach = list(manual) if manual else ([("?", "—", 1)] * 6 if ghost else d["achievements"][:8]); n = len(ach); c.h = 290; T = 12
-    if ghost: c.tag = "placeholder"
     c.add(c.text(34, 44, "GitHub Achievements", "b7", 22))
     if ghost: c.add(c.text(34, 68, "empty for now · fills in later", "m4", 12, MUTED))
     elif d.get("ach_sample"): c.add(c.text(34, 68, "sample badges · live scrape failed", "m4", 12, MUTED))
