@@ -33,11 +33,19 @@ CONFIG = {
     ],
     "orbit": ["python", "pytorch", "react", "javascript", "docker", "git", "postgresql", "openjdk"],
     # Empty placeholder cards. Fill these in later (name / description / language / tech slugs) and remove "empty": True.
+    # your badges. Third value = tier (1 = no chip, 2 or 3 shows an x2 / x3 chip). Set it to the number shown on your GitHub profile.
+    "achievements": [("quickdraw", "Quickdraw", 1), ("pull-shark", "Pull Shark", 1), ("yolo", "YOLO", 1), ("pair-extraordinaire", "Pair Extraordinaire", 1)],
     "empty_cards": True,   # trophy cabinet + achievements show as empty slots until you set this to False
     "projects": [
-        {"repo": "project-name", "url": "https://github.com/NazoPicasso?tab=repositories", "lang": "Language", "lc": "#17120C",
-         "desc": "Short description goes here: what it does and what it is built with.", "tech": [], "placeholder": True, "empty": True}
-        for _ in range(4)
+        {"repo": "PromptGuard", "url": "https://github.com/NazoPicasso/PromptGuard", "lang": "Python",
+         "desc": "Detects prompt injection in LLM apps and scores defences.", "tech": ["python", "pytorch"]},
+        {"repo": "Kiro_AWSBuild", "url": "https://github.com/NazoPicasso/Kiro_AWSBuild", "lang": "Python",
+         "desc": "Trading signal dashboard that analyzes NASDAQ stocks with technical and fundamental indicators to give BUY/HOLD/SELL calls.",
+         "tech": ["python", "javascript", "html5", "css"]},
+        {"repo": "Object-Oriented-Prog", "url": "https://github.com/NazoPicasso/Object-Oriented-Prog", "lang": "Java",
+         "desc": "Command-line internship placement system linking students, company reps and Career Center staff.", "tech": ["openjdk"]},
+        {"repo": "KampongWatch", "url": "https://github.com/NazoPicasso/KampongWatch", "lang": "Python",
+         "desc": "Singapore-focused scam-detection and civic fact-checking platform.", "tech": ["python", "html5"]},
     ],
     "platforms": [
         {"slug": "leetcode", "name": "LeetCode", "solved": None, "goal": 1, "user": None, "url": "https://leetcode.com/", "color": "#FF8A3D"},
@@ -398,7 +406,7 @@ ICON_PATHS = {
 def stroke_icon(c, name, x, y, size, color, anim=True):
     cls = ' class="draw"' if anim and not c.static else ""
     return (f'<g transform="translate({r(x)} {r(y)}) scale({r(size / 24, 3)})" fill="none" stroke="{color}" stroke-width="2" '
-            f'stroke-linecap="round" stroke-linejoin="round"><path d="{ICON_PATHS[name]}" pathLength="1"{cls} stroke-dasharray="1"/></g>')
+            f'stroke-linecap="round" stroke-linejoin="round"><path d="{ICON_PATHS[name]}"{cls}/></g>')
 
 def avatar_assets(img, n=24, size=320):
     from PIL import Image
@@ -497,7 +505,7 @@ def card_header(c, d):
     c.add(c.text(X0 - 3, 162, nm, "b8", size, TEXT, extra='letter-spacing="-1.5"'))
     c.add(f'<rect x="{X0}" y="182" width="64" height="5" rx="2.5" fill="{TANG}"/>')
 
-    # typewriter
+    # typewriter: CSS only. An opaque cover slides right to reveal the text (works in Safari, Chrome, Firefox)
     fs = 26; cw = FONTS["m4"].adv("a") * fs; ty = 246; tx = X0 + cw * 2
     c.add(c.text(X0, ty, ">", "m4", fs, TANG))
     roles = CONFIG["roles"]
@@ -505,23 +513,31 @@ def card_header(c, d):
         c.add(c.text(tx, ty, roles[0], "m4", fs, TEXT))
         c.add(f'<rect x="{r(tx + cw * len(roles[0]) + 3)}" y="{ty - fs + 4}" width="{r(cw * .9)}" height="{fs}" fill="{TANG}"/>')
     else:
-        ev = []; t = 0.0
+        ev, segs, t = [], [], 0.0
         for j, role in enumerate(roles):
-            n = len(role)
+            n = len(role); t0 = t
             for k in range(n + 1): ev.append((t + k * .075, j, k))
             t += n * .075 + 1.7
             for k in range(n - 1, -1, -1): ev.append((t + (n - k) * .035, j, k))
-            t += n * .035 + .4
-        total = t
+            t += n * .035 + .4; segs.append((t0, t))
+        total = t; pc = lambda x: r(min(100, x / total * 100), 3)
+        def frames(d_): return "".join(f"{k}%{{{v}}}" for k, v in d_.items())
+        ST = "steps(1,end)"
         for j, role in enumerate(roles):
-            cid = f"{c.p}tw{j}"
-            keyT, vals = kt([(e[0], r(e[2] * cw, 2) if e[1] == j else 0) for e in ev], total)
-            c.defs.append(f'<clipPath id="{cid}"><rect x="{r(tx)}" y="{ty - fs - 2}" height="{fs + 12}" width="0">'
-                          f'<animate attributeName="width" dur="{r(total, 2)}s" repeatCount="indefinite" calcMode="discrete" keyTimes="{keyT}" values="{vals}"/></rect></clipPath>')
-            c.add(c.text(tx, ty, role, "m4", fs, TEXT, extra=f'clip-path="url(#{cid})"'))
-        keyT, vals = kt([(e[0], r(tx + e[2] * cw + 3, 2)) for e in ev], total)
-        c.add(f'<rect y="{ty - fs + 4}" width="{r(cw * .9)}" height="{fs}" fill="{TANG}"><animate attributeName="x" dur="{r(total, 2)}s" repeatCount="indefinite" '
-              f'calcMode="discrete" keyTimes="{keyT}" values="{vals}"/><animate attributeName="opacity" dur="1s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.6" values="1;0"/></rect>')
+            cov = {"0": "transform:translateX(0)"}
+            for (tt, jj, k) in ev:
+                if jj == j: cov[pc(tt)] = f"transform:translateX({r(k * cw, 2)}px)"
+            vis = {"0": "opacity:0"}; vis[pc(segs[j][0])] = "opacity:1"; vis[pc(segs[j][1])] = "opacity:0" if segs[j][1] < total else "opacity:1"
+            if segs[j][1] >= total: vis.pop(pc(segs[j][1]), None)
+            kc, kv = c.kf(frames(cov)), c.kf(frames(vis))
+            c.rule(f".cv{j}", f"animation:{kc} {r(total, 2)}s {ST} infinite"); c.rule(f".vv{j}", f"animation:{kv} {r(total, 2)}s {ST} infinite")
+            c.add(f'<g class="vv{j}" opacity="0">' + c.text(tx, ty, role, "m4", fs, TEXT)
+                  + f'<rect class="cv{j}" x="{r(tx)}" y="{ty - fs - 4}" width="640" height="{fs + 18}" fill="{BG}"/></g>')
+        cur = {"0": "transform:translateX(0)"}
+        for (tt, jj, k) in ev: cur[pc(tt)] = f"transform:translateX({r(k * cw, 2)}px)"
+        kcur = c.kf(frames(cur)); kbl = c.kf("0%{opacity:1}60%{opacity:0}")
+        c.rule(".cur", f"animation:{kcur} {r(total, 2)}s {ST} infinite,{kbl} 1s {ST} infinite")
+        c.add(f'<rect class="cur" x="{r(tx + 3)}" y="{ty - fs + 4}" width="{r(cw * .9)}" height="{fs}" fill="{TANG}"/>')
 
     # info lines
     info = [("pin", TANG, CONFIG["location"]), ("cap", BUTTER, f'{CONFIG["college"]} · {CONFIG["years"]}'), ("bulb", SAGE, "Learning: " + CONFIG["learning"])]
@@ -529,7 +545,7 @@ def card_header(c, d):
         y = 306 + i * 40
         c.add(stroke_icon(c, ic, X0 - 1, y - 18, 24, col))
         c.add(c.text(X0 + 38, y, txt, "m4", 17, TEXT))
-    c.rule(".draw", "animation:dr 14s ease-in-out infinite both"); c.css.append("@keyframes dr{0%,6%{stroke-dashoffset:1}18%,90%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}")
+    c.rule(".draw", "animation:dr 14s ease-in-out infinite both"); c.css.append("@keyframes dr{0%,6%{opacity:0}18%,90%{opacity:1}100%{opacity:0}}")
 
     # stats row
     c.add(f'<line x1="{X0}" y1="400" x2="{FULL - 50}" y2="400" stroke="{BORDER}"/>')
@@ -689,7 +705,7 @@ def card_stats(c, d):
             spl = 'calcMode="spline" keySplines=".2 .8 .2 1;0 0 1 1;.6 0 .8 .2"'
             base = f'dur="{T}s" begin="{dl}s" repeatCount="indefinite" keyTimes="{keyT}" {spl}'
             for pts, fpts, fill in ((left, fleft, cl), (right, fright, cr)):
-                c.add(f'<polygon points="{fpts}" fill="{fill}"><animate attributeName="points" values="{fpts};{pts};{pts};{fpts}" {base}/></polygon>')
+                c.add(f'<polygon points="{pts}" fill="{fill}"><animate attributeName="points" values="{fpts};{pts};{pts};{fpts}" {base}/></polygon>')
             tv = f"0 {r(h)};0 0;0 0;0 {r(h)}"
             c.add(f'<g><animateTransform attributeName="transform" type="translate" values="{tv}" {base}/>'
                   f'<polygon points="{top}" fill="{col}"/>'
@@ -1021,8 +1037,8 @@ GLYPH = {
 }
 
 def card_achievements(c, d):
-    ghost = CONFIG.get("empty_cards", True)
-    ach = [("?", "—", 1)] * 6 if ghost else d["achievements"][:8]; n = len(ach); c.h = 290; T = 12
+    manual = CONFIG.get("achievements"); ghost = (not manual) and CONFIG.get("empty_cards", True)
+    ach = list(manual) if manual else ([("?", "—", 1)] * 6 if ghost else d["achievements"][:8]); n = len(ach); c.h = 290; T = 12
     if ghost: c.tag = "placeholder"
     c.add(c.text(34, 44, "GitHub Achievements", "b7", 22))
     if ghost: c.add(c.text(34, 68, "empty for now · fills in later", "m4", 12, MUTED))
@@ -1090,9 +1106,8 @@ def card_project(i):
         c.add(f'<path transform="translate(30 30) scale(1.1)" fill="none" stroke="{DARK}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/>')
         c.add(c.text(68, 54, p["repo"], "b8", 28, DARK))
         pw = c.tw("Public", "m4", 12) + 22; c.add(f'<rect x="{W - 30 - pw}" y="34" width="{r(pw)}" height="24" rx="12" fill="none" stroke="{DARK}" stroke-opacity=".55" stroke-width="1.5"/>' + c.text(W - 30 - pw / 2, 51, "Public", "m4", 12, DARK, "middle"))
-        lines = wrap(c, p["desc"], "b5", 17, W - 64)[:2]
-        if len(lines) == 2 and c.tw(lines[1], "b5", 17) > W - 64 - 10: lines[1] = lines[1].rstrip(" .,") + "…"
-        for k, l in enumerate(lines): c.add(c.text(30, 98 + k * 25, l, "b5", 17, DARK, extra='opacity=".88"'))
+        lines = wrap(c, p["desc"], "b5", 16, W - 64)[:3]
+        for k, l in enumerate(lines): c.add(c.text(30, 96 + k * 23, l, "b5", 16, DARK, extra='opacity=".88"'))
         lw = c.tw(p["lang"], "m4", 13) + 38
         c.add(f'<rect x="30" y="166" width="{r(lw)}" height="32" rx="16" fill="{DARK}" fill-opacity=".14"/><circle cx="48" cy="182" r="6" fill="{DARK}"/>' + c.text(62, 187, p["lang"], "m4", 13, DARK))
         for k in range(4):
@@ -1133,14 +1148,14 @@ def card_footer(c, d):
     c.add(c.text(x0, y, "$", "m4", fs, TANG)); tx = x0 + cw * 2
     if c.static:
         c.add(c.text(tx, y, t, "m4", fs, TEXT), f'<rect x="{r(tx + n * cw + 3)}" y="{y - fs + 4}" width="{r(cw * .9)}" height="{fs}" fill="{TANG}"/>'); return
-    T = 11; ev = [(0.5 + k * .07, k) for k in range(n + 1)]
-    kk, vv = kt([(0, 0)] + [(a, r(k * cw, 2)) for a, k in ev], T)
-    cid = c.uid("fc")
-    c.defs.append(f'<clipPath id="{cid}"><rect x="{r(tx)}" y="{y - fs - 2}" height="{fs + 12}" width="0"><animate attributeName="width" dur="{T}s" repeatCount="indefinite" calcMode="discrete" keyTimes="{kk}" values="{vv}"/></rect></clipPath>')
-    c.add(c.text(tx, y, t, "m4", fs, TEXT, extra=f'clip-path="url(#{cid})"'))
-    kk2, vv2 = kt([(0, r(tx + 3, 2))] + [(a, r(tx + k * cw + 3, 2)) for a, k in ev], T)
-    c.add(f'<rect y="{y - fs + 4}" width="{r(cw * .9)}" height="{fs}" fill="{TANG}"><animate attributeName="x" dur="{T}s" repeatCount="indefinite" calcMode="discrete" keyTimes="{kk2}" values="{vv2}"/>'
-          f'<animate attributeName="opacity" dur="1s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.6" values="1;0"/></rect>')
+    T = 11; ev = [(0.5 + k * .07, k) for k in range(n + 1)]; pc = lambda x: r(min(100, x / T * 100), 3)
+    cov = {"0": "transform:translateX(0)"}; cur = {"0": "transform:translateX(0)"}
+    for tt, k in ev: cov[pc(tt)] = cur[pc(tt)] = f"transform:translateX({r(k * cw, 2)}px)"
+    fr = lambda d_: "".join(f"{k}%{{{v}}}" for k, v in d_.items())
+    kc, kcur, kbl = c.kf(fr(cov)), c.kf(fr(cur)), c.kf("0%{opacity:1}60%{opacity:0}")
+    c.rule(".fcv", f"animation:{kc} {T}s steps(1,end) infinite"); c.rule(".fcur", f"animation:{kcur} {T}s steps(1,end) infinite,{kbl} 1s steps(1,end) infinite")
+    c.add(c.text(tx, y, t, "m4", fs, TEXT), f'<rect class="fcv" x="{r(tx)}" y="{y - fs - 4}" width="{r(cw * n + 30)}" height="{fs + 18}" fill="{BG}"/>',
+          f'<rect class="fcur" x="{r(tx + 3)}" y="{y - fs + 4}" width="{r(cw * .9)}" height="{fs}" fill="{TANG}"/>')
 
 
 # ───────────────────────────── README + workflow + main ─────────────────────────────
@@ -1258,7 +1273,7 @@ def main():
     compose("stack", card_stack, d, kind=None)
     compose("stats", card_stats, d); compose("languages", card_langs, d)
     compose("streak", card_streak, d); compose("tetris", card_tetris, d); compose("activity", card_activity, d)
-    compose("trophies", card_trophies, d); compose("achievements", card_achievements, d)
+    compose("trophies", card_trophies, d); compose("achievements", card_achievements, d, kind=None if CONFIG.get("achievements") else "gh")
     compose("competitive", card_cp, d, kind="cfg")
     for i in range(len(CONFIG["projects"])): compose(f"project-{i + 1}", card_project(i), d, kind="cfg")
     for i, (n, *_ ) in enumerate(CONFIG["links"]): compose(f"link-{n.lower()}", card_button(i), d, kind=None)
