@@ -50,11 +50,11 @@
 ## 🚀 Projects
 
 <p align="center">
-<a href="https://github.com/NazoPicasso?tab=repositories"><img src="profile/cards/project-1.svg" width="49%" alt="project-name"/></a>
-<a href="https://github.com/NazoPicasso?tab=repositories"><img src="profile/cards/project-2.svg" width="49%" alt="project-name"/></a>
+<a href="https://github.com/NazoPicasso/PromptGuard"><img src="profile/cards/project-1.svg" width="49%" alt="PromptGuard"/></a>
+<a href="https://github.com/NazoPicasso/Kiro_AWSBuild"><img src="profile/cards/project-2.svg" width="49%" alt="Kiro_AWSBuild"/></a>
 <br/>
-<a href="https://github.com/NazoPicasso?tab=repositories"><img src="profile/cards/project-3.svg" width="49%" alt="project-name"/></a>
-<a href="https://github.com/NazoPicasso?tab=repositories"><img src="profile/cards/project-4.svg" width="49%" alt="project-name"/></a>
+<a href="https://github.com/NazoPicasso/Object-Oriented-Prog"><img src="profile/cards/project-3.svg" width="49%" alt="Object-Oriented-Prog"/></a>
+<a href="https://github.com/NazoPicasso/KampongWatch"><img src="profile/cards/project-4.svg" width="49%" alt="KampongWatch"/></a>
 <br/>
 </p>
 
