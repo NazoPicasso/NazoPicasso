@@ -47,21 +47,23 @@ CONFIG = {
         {"repo": "KampongWatch", "url": "https://github.com/NazoPicasso/KampongWatch", "lang": "Python",
          "desc": "Singapore-focused scam-detection and civic fact-checking platform.", "tech": ["python", "html5"]},
     ],
+    # handles are used for the links and for auto-fetching counts. Numbers live in profile/data.json (easy to edit); auto-fetch overrides them when it works.
     "platforms": [
-        {"slug": "leetcode", "name": "LeetCode", "solved": None, "goal": 1, "user": None, "url": "https://leetcode.com/", "color": "#FF8A3D"},
-        {"slug": "codechef", "name": "CodeChef", "solved": None, "goal": 1, "user": None, "url": "https://www.codechef.com/", "color": "#FF9EB1"},
-        {"slug": "geeksforgeeks", "name": "GeeksforGeeks", "solved": None, "goal": 1, "user": None, "url": "https://www.geeksforgeeks.org/", "color": "#8FD694"},
-        {"slug": "hackerrank", "name": "HackerRank", "solved": None, "goal": 1, "user": None, "url": "https://www.hackerrank.com/", "color": "#FFD45C"},
+        {"slug": "leetcode", "name": "LeetCode", "solved": 2, "goal": 60, "user": "Naaz_codes", "url": "https://leetcode.com/u/Naaz_codes/", "color": "#FF8A3D"},
+        {"slug": "codechef", "name": "CodeChef", "solved": None, "goal": None, "user": "code_ramsay10", "url": "https://www.codechef.com/users/code_ramsay10", "color": "#FF9EB1"},
+        {"slug": "geeksforgeeks", "name": "GeeksforGeeks", "solved": None, "goal": None, "user": "nikunjkau8z9l", "url": "https://www.geeksforgeeks.org/user/nikunjkau8z9l/", "color": "#8FD694"},
+        {"slug": "hackerrank", "name": "HackerRank", "solved": None, "goal": None, "user": None, "url": "https://www.hackerrank.com/", "color": "#FFD45C"},
     ],
+    "badge_reference_users": ["getify", "yyx990803", "kentcdodds", "tj", "mojombo"],  # public profiles only used to read GitHub's official badge image URLs
     "platforms_placeholder": True,
     # only the profiles that are in your README; add LeetCode / CodeChef / GfG / HackerRank here once you have handles
     "links": [
         ("Email", "gmail", "https://mail.google.com/mail/?view=cm&fs=1&to=nikunjkaushik211@gmail.com&su=Connecting%20with%20Nikunj", "#FF8A3D"),
         ("LinkedIn", "linkedin", "https://www.linkedin.com/in/nikunj-k1012", "#FF9EB1"),
         ("GitHub", "github", "https://github.com/NazoPicasso", "#8FD694"),
-        ("LeetCode", "leetcode", "https://leetcode.com/", "#FFD45C"),
-        ("CodeChef", "codechef", "https://www.codechef.com/", "#FF8A3D"),
-        ("GeeksforGeeks", "geeksforgeeks", "https://www.geeksforgeeks.org/", "#FF9EB1"),
+        ("LeetCode", "leetcode", "https://leetcode.com/u/Naaz_codes/", "#FFD45C"),
+        ("CodeChef", "codechef", "https://www.codechef.com/users/code_ramsay10", "#FF8A3D"),
+        ("GeeksforGeeks", "geeksforgeeks", "https://www.geeksforgeeks.org/user/nikunjkau8z9l/", "#FF9EB1"),
         ("HackerRank", "hackerrank", "https://www.hackerrank.com/", "#8FD694"),
     ],
     "footer": "Thanks for stopping by — let's build something that scales.",
@@ -73,6 +75,7 @@ TANG, BUTTER, SAGE, BLUSH = "#FF8A3D", "#FFD45C", "#8FD694", "#FF9EB1"
 HEAT = ["#1C1E22", "#2E4429", "#4C7A38", "#8FD694", "#FFD45C", "#FF8A3D"]
 DARK = "#17120C"
 FULL, HALF = 1280, 630
+VER = "20261204b"   # bump this when you change cards, then re-run: forces browsers/GitHub to refetch the images
 
 # ───────────────────────────── helpers ─────────────────────────────
 def r(x, p=1):
@@ -955,6 +958,62 @@ def card_activity(c, d):
         c.add(f'<g style="animation:{kd} {T}s linear infinite both"><circle r="11" fill="{TANG}" opacity=".3"/><circle r="6" fill="{TEXT}" stroke="{TANG}" stroke-width="3"/>'
               f'<animateMotion dur="{T}s" repeatCount="indefinite" path="{ridge}" keyPoints="0;0;1;1" keyTimes="0;.19;.74;1" calcMode="linear"/></g>')
 
+# ───────────────────────────── live counts for competitive platforms (best effort) ─────────────────────────────
+def lc_count(user):
+    q = json.dumps({"query": "query u($u:String!){matchedUser(username:$u){submitStats{acSubmissionNum{difficulty count}}}}", "variables": {"u": user}}).encode()
+    out = json.loads(http("https://leetcode.com/graphql", q, {"Content-Type": "application/json", "Referer": "https://leetcode.com/"}))
+    for e in out["data"]["matchedUser"]["submitStats"]["acSubmissionNum"]:
+        if e["difficulty"] == "All": return int(e["count"])
+
+def cc_count(user):
+    m = re.search(r"Total Problems Solved:\s*(\d+)", http(f"https://www.codechef.com/users/{user}").decode("utf8", "ignore"))
+    return int(m.group(1)) if m else None
+
+def gfg_count(user):
+    h = http(f"https://www.geeksforgeeks.org/user/{user}/").decode("utf8", "ignore")
+    m = re.search(r'"total_problems_solved"\s*:\s*(\d+)', h) or re.search(r"Problems Solved[^0-9]{0,120}?(\d+)", h)
+    return int(m.group(1)) if m else None
+
+FETCHERS = {"leetcode": lc_count, "codechef": cc_count, "geeksforgeeks": gfg_count}
+
+def refresh_platforms():
+    try: js = json.loads((HERE / "data.json").read_text())
+    except Exception: js = {}
+    for p in CONFIG["platforms"]:
+        j = js.get(p["slug"], {})
+        if "solved" in j: p["solved"] = j["solved"]
+        if "goal" in j: p["goal"] = j["goal"]
+        if p["user"] and p["slug"] in FETCHERS:
+            try: v = FETCHERS[p["slug"]](p["user"])
+            except Exception as e: v = None; print(f"  {p['slug']}: live fetch failed ({e}); using data.json")
+            if v is not None: p["solved"] = v; print(f"  {p['slug']}: live count {v}")
+    CONFIG["_placeholder_competitive"] = any(p["user"] is None for p in CONFIG["platforms"])
+
+# ───────────────────────────── official GitHub badge art ─────────────────────────────
+TIER_NAME = {1: "default", 2: "bronze", 3: "silver", 4: "gold"}
+BADGE_RE = re.compile(r"https://github\.githubassets\.com/assets/([a-z0-9-]+?)-(default|bronze|silver|gold)-[a-f0-9]+\.png")
+_BADGE_IDX, _BADGE_IMG = None, {}
+
+def badge_image(slug, tier):
+    """official badge PNG as a data URI (None if it cannot be fetched -> drawn badge is used)"""
+    global _BADGE_IDX
+    if _BADGE_IDX is None:
+        _BADGE_IDX = {}
+        for u in [CONFIG["username"]] + CONFIG.get("badge_reference_users", []):
+            try: html = http(f"https://github.com/{u}?tab=achievements").decode("utf8", "ignore")
+            except Exception: continue
+            for m in BADGE_RE.finditer(html): _BADGE_IDX.setdefault((m.group(1), m.group(2)), m.group(0))
+    url = _BADGE_IDX.get((slug, TIER_NAME.get(tier, "default"))) or next((_BADGE_IDX[(slug, t)] for t in TIER_NAME.values() if (slug, t) in _BADGE_IDX), None)
+    if not url: return None
+    if url not in _BADGE_IMG:
+        try:
+            from PIL import Image
+            im = Image.open(io.BytesIO(http(url))).convert("RGBA"); im.thumbnail((256, 256))
+            buf = io.BytesIO(); im.save(buf, "PNG", optimize=True)
+            _BADGE_IMG[url] = "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
+        except Exception as e: print("  badge download failed:", slug, e); _BADGE_IMG[url] = None
+    return _BADGE_IMG[url]
+
 # ───────────────────────────── 8. trophy cabinet ─────────────────────────────
 METALS = {
     "gold": ["#7A4E0C", "#E0A526", "#FFF1B3", "#E0A526", "#7A4E0C"],
@@ -1054,14 +1113,16 @@ def card_achievements(c, d):
         cx = 64 + R + (FULL - 128 - 2 * R) * (i / max(1, n - 1)) if n > 1 else FULL / 2; cy = 148; col = "#3A3D43" if ghost else accents[i % 4]
         bg = c.grad([(0, "#22252A"), (1, "#15171A")], 0, 0, 0, 1)
         gl = GLYPH.get(slug, GLYPH["starstruck"])
+        img = None if ghost else badge_image(slug, tier)
         hexg = (f'<polygon points="{hexp}" fill="url(#{bg})" stroke="{col}" stroke-width="3" stroke-linejoin="round"{' stroke-dasharray="7 6"' if ghost else ''}/><polygon points="{hexi}" fill="none" stroke="{col}" stroke-opacity=".35" stroke-width="1.2"/>')
         fcls = "" if c.static else ' class="bf"'
         glyph = (f'<g{fcls} style="transform-box:fill-box;transform-origin:center;{"" if c.static else f"animation-delay:{r(i * .7, 1)}s"}"><g transform="translate(-24 -24) scale(2)" fill="none" stroke="{col}" stroke-width="1.7" '
                  f'stroke-linecap="round" stroke-linejoin="round"><path d="{gl}"/></g></g>')
         if ghost: glyph = c.text(0, 14, "?", "b8", 44, col, "middle")
+        if img: hexg = f'<image href="{img}" x="-60" y="-60" width="120" height="120"/>'; glyph = ""
         chip = ""
         if tier > 1 and not ghost:
-            chip = f'<g transform="translate({R - 14} {R - 20})"><rect x="-18" y="-11" width="36" height="22" rx="11" fill="{col}" stroke="{BG}" stroke-width="3"/>' + c.text(0, 5, f"x{tier}", "b8", 13, DARK, "middle") + "</g>"
+            chip = f'<g transform="translate({R - 14} {R - 20})"><rect x="-18" y="-11" width="36" height="22" rx="11" fill="{'#2D333B' if img else col}" stroke="{BG}" stroke-width="3"/>' + c.text(0, 5, f"x{tier}", "b8", 13, TEXT if img else DARK, "middle") + "</g>"
         size = 16
         while c.tw(name, "b7", size) > 150 and size > 11: size -= 1
         lab = c.text(0, R + 38, name, "b7", size, TEXT, "middle")
@@ -1085,11 +1146,12 @@ def card_cp(c, d):
             ks = c.kf("0%,55%{transform:translateX(-120px)}80%,100%{transform:translateX(480px)}")
             g += f'<g style="animation:{ks} {T}s ease-in-out infinite;animation-delay:{r(i * .9, 1)}s"><polygon points="{r(x)},{y - 4} {r(x + 70)},{y - 4} {r(x + 20)},{y + H + 4} {r(x - 50)},{y + H + 4}" fill="url(#{shine})"/></g>'
         g += '</g>'
-        bw = W - 48; solved = p["solved"]; prog = 0 if solved is None else min(1, solved / p["goal"])
+        bw = W - 48; solved = p["solved"]; goal = p.get("goal"); prog = 0 if (solved is None or not goal) else min(1, solved / goal)
         sv = "—" if solved is None else str(solved)
         g += (c.text(x + 24, y + 48, p["name"], "b8", 26, DARK) + c.text(x + 24, y + 70, "@" + (p["user"] or "your-handle"), "m4", 13, DARK, extra='opacity=".7"')
               + c.text(x + 24, y + 134, sv, "b8", 58, DARK) + c.text(x + 24 + c.tw(sv, "b8", 58) + 10, y + 134, "solved", "m4", 14, DARK, extra='opacity=".75"')
               + f'<rect x="{r(x + 24)}" y="{y + H - 22}" width="{r(bw)}" height="8" rx="4" fill="{DARK}" opacity=".18"/><rect x="{r(x + 24)}" y="{y + H - 22}" width="{r(bw * prog)}" height="8" rx="4" fill="{DARK}" opacity=".85"/>')
+        if goal: g += c.text(x + W - 24, y + H - 30, f"goal {goal}", "m4", 11, DARK, "end", 'opacity=".7"')
         c.add(f'<a href="{esc(p["url"])}">{fl}{g}{"</g>" if fl else ""}</a>')
 
 
@@ -1160,13 +1222,13 @@ def card_footer(c, d):
 
 # ───────────────────────────── README + workflow + main ─────────────────────────────
 def write_readme(user):
-    img = lambda n, w="100%", alt="": f'<img src="profile/cards/{n}.svg" width="{w}" alt="{esc(alt or n)}"/>'
-    links = "".join(f'<a href="{esc(u)}"><img src="profile/cards/link-{n.lower()}.svg" width="13.4%" alt="{n}"/></a>\n' for n, _, u, _ in CONFIG["links"])
+    img = lambda n, w="100%", alt="": f'<img src="profile/cards/{n}.svg?v={VER}" width="{w}" alt="{esc(alt or n)}"/>'
+    links = "".join(f'<a href="{esc(u)}"><img src="profile/cards/link-{n.lower()}.svg?v={VER}" width="13.4%" alt="{n}"/></a>\n' for n, _, u, _ in CONFIG["links"])
     projects = "\n".join(
-        f'<a href="{esc(p["url"])}"><img src="profile/cards/project-{i + 1}.svg" width="49%" alt="{esc(p["repo"])}"/></a>' + ("" if i % 2 == 0 else "\n<br/>")
+        f'<a href="{esc(p["url"])}"><img src="profile/cards/project-{i + 1}.svg?v={VER}" width="49%" alt="{esc(p["repo"])}"/></a>' + ("" if i % 2 == 0 else "\n<br/>")
         for i, p in enumerate(CONFIG["projects"]))
     cp = f'<p align="center">{img("competitive", alt="Competitive programming")}</p>'
-    def pbtn(p): return f'<a href="{esc(p["url"])}"><img src="profile/cards/project-{CONFIG["projects"].index(p) + 1}.svg" width="49%" alt="{esc(p["repo"])}"/></a>'
+    def pbtn(p): return f'<a href="{esc(p["url"])}"><img src="profile/cards/project-{CONFIG["projects"].index(p) + 1}.svg?v={VER}" width="49%" alt="{esc(p["repo"])}"/></a>'
 
     md = f'''<!-- Cards are generated into profile/cards/ by profile/render.py (GitHub Action). This file is regenerated too: edit write_readme() in render.py. -->
 <h1 align="center">Hey, I'm Nikunj 👋</h1>
@@ -1266,7 +1328,7 @@ def main():
     load_fonts()
     print("loading data…"); d = load_data()
     print(f"  {'SAMPLE' if d['sample'] else 'LIVE'} data for @{d['login']}")
-    CONFIG["_placeholder_competitive"] = CONFIG.get("platforms_placeholder", False)
+    refresh_platforms()
     for i, p in enumerate(CONFIG["projects"]): CONFIG[f"_placeholder_project-{i + 1}"] = p.get("placeholder", False)
     print("rendering cards…")
     compose("header", card_header, d); compose("about", card_about, d, kind=None)
